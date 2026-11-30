@@ -1,0 +1,15 @@
+# Arquivos gerados na compilação
+/build/
+/dist/
+*.class
+
+# Configurações locais do NetBeans
+/nbproject/private/
+
+# Configurações e arquivos locais
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
